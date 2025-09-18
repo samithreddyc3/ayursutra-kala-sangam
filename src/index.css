@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AyurSutra Design System - Professional Ayurvedic Healthcare Software
+All colors MUST be HSL for proper theming.
+*/
+
+@layer base {
+  :root {
+    /* Core Brand Colors - Ayurvedic Theme */
+    --background: 32 20% 98%;
+    --foreground: 25 15% 15%;
+
+    /* Card & Surface Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 25 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 15% 15%;
+
+    /* Primary - Saffron/Amber (Traditional Ayurveda) */
+    --primary: 35 85% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 35 85% 45%;
+    --primary-light: 35 85% 95%;
+
+    /* Secondary - Forest Green (Natural Healing) */
+    --secondary: 150 40% 35%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 150 40% 25%;
+    --secondary-light: 150 40% 95%;
+
+    /* Accent - Gold (Wisdom & Tradition) */
+    --accent: 45 90% 60%;
+    --accent-foreground: 25 15% 15%;
+    --accent-hover: 45 90% 50%;
+    --accent-light: 45 90% 95%;
+
+    /* Muted - Warm Neutrals */
+    --muted: 32 20% 94%;
+    --muted-foreground: 25 10% 45%;
+
+    /* Status Colors */
+    --success: 150 60% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 40 95% 55%;
+    --warning-foreground: 25 15% 15%;
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Interface Elements */
+    --border: 32 20% 88%;
+    --input: 32 20% 88%;
+    --ring: 35 85% 55%;
+
+    /* Gradients - Professional Healthcare Aesthetic */
+    --gradient-primary: linear-gradient(135deg, hsl(35 85% 55%), hsl(35 85% 65%));
+    --gradient-secondary: linear-gradient(135deg, hsl(150 40% 35%), hsl(150 40% 45%));
+    --gradient-accent: linear-gradient(135deg, hsl(45 90% 60%), hsl(35 85% 55%));
+    --gradient-hero: linear-gradient(135deg, hsl(35 85% 55%), hsl(45 90% 60%), hsl(150 40% 35%));
+    --gradient-subtle: linear-gradient(180deg, hsl(32 20% 98%), hsl(32 20% 95%));
+
+    /* Shadows - Medical Grade Elevation */
+    --shadow-sm: 0 2px 8px -2px hsl(35 85% 55% / 0.1);
+    --shadow-md: 0 8px 20px -4px hsl(35 85% 55% / 0.15);
+    --shadow-lg: 0 16px 32px -8px hsl(35 85% 55% / 0.2);
+    --shadow-glow: 0 0 24px hsl(35 85% 55% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.75rem;
+
+    /* Dark Mode Overrides */
+  }
+
+  .dark {
+    /* Dark Mode - Professional Healthcare Dark Theme */
+    --background: 25 15% 8%;
+    --foreground: 32 20% 95%;
+
+    --card: 25 15% 10%;
+    --card-foreground: 32 20% 95%;
+
+    --popover: 25 15% 10%;
+    --popover-foreground: 32 20% 95%;
+
+    --primary: 35 85% 60%;
+    --primary-foreground: 25 15% 8%;
+    --primary-hover: 35 85% 70%;
+    --primary-light: 35 85% 15%;
+
+    --secondary: 150 40% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 150 40% 50%;
+    --secondary-light: 150 40% 15%;
+
+    --accent: 45 90% 65%;
+    --accent-foreground: 25 15% 8%;
+    --accent-hover: 45 90% 75%;
+    --accent-light: 45 90% 15%;
+
+    --muted: 25 15% 12%;
+    --muted-foreground: 32 20% 60%;
+
+    --border: 25 15% 18%;
+    --input: 25 15% 18%;
+    --ring: 35 85% 60%;
+
+    /* Dark Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(35 85% 60%), hsl(35 85% 70%));
+    --gradient-secondary: linear-gradient(135deg, hsl(150 40% 40%), hsl(150 40% 50%));
+    --gradient-accent: linear-gradient(135deg, hsl(45 90% 65%), hsl(35 85% 60%));
+    --gradient-hero: linear-gradient(135deg, hsl(35 85% 60%), hsl(45 90% 65%), hsl(150 40% 40%));
+    --gradient-subtle: linear-gradient(180deg, hsl(25 15% 8%), hsl(25 15% 10%));
+
+    --sidebar-background: 25 15% 8%;
+    --sidebar-foreground: 32 20% 90%;
+    --sidebar-primary: 35 85% 60%;
+    --sidebar-primary-foreground: 25 15% 8%;
+    --sidebar-accent: 25 15% 12%;
+    --sidebar-accent-foreground: 32 20% 90%;
+    --sidebar-border: 25 15% 18%;
+    --sidebar-ring: 35 85% 60%;
+  }
+}
+
+/* Custom Component Classes */
+@layer components {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  
+  .gradient-accent {
+    background: var(--gradient-accent);
+  }
+  
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+  
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
